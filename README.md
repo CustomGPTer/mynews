@@ -12,6 +12,18 @@
 
 MyNews is a private news reader: follow the sources you choose from a directory by country and language, or add any RSS, Atom or JSON feed, with magazine layouts, keyword filters, boards and offline reading. No account and no tracking.
 
+### Reading
+
+- **Any feed:** RSS, Atom and JSON Feed, with publisher timestamps.
+- **Layouts:** Magazine, comfortable and compact.
+- **Reader mode:** Text size, margins and keep-screen-on.
+
+### Control
+
+- **Keyword filters:** Mute or include words and phrases.
+- **Duplicate grouping:** One entry for matching headlines.
+- **Alerts:** Keyword alerts with quiet hours.
+
 ## Download the MyNews APK
 
 - **Official download:** [torusapps.com/mynews](https://torusapps.com/mynews/), with the app's screens, release notes and privacy X-ray.
